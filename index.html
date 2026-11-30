@@ -172,6 +172,9 @@ section{padding:70px 0;position:relative}
 .proj p{color:var(--text-soft);font-size:.92rem;font-weight:300;flex:1}
 .proj-foot{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
 .proj-stack{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:var(--text-dim)}
+.proj-vedette{grid-column:1/-1;border-color:var(--accent);position:relative}
+.proj-vedette h3{font-size:1.25rem}
+.proj-badge{align-self:flex-start;font-size:.72rem;font-weight:600;letter-spacing:.04em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 10px}
 .proj-link{color:var(--accent);font-size:.85rem;font-weight:600;display:inline-flex;align-items:center;gap:5px;transition:gap .2s}
 .proj-link:hover{gap:9px}
 
@@ -399,6 +402,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:v
       <p class="sec-sub" data-fr="Des outils interactifs déployés en ligne. Si une app est en veille, cliquez sur « Yes, get this app back up! » — elle redémarre en quelques secondes." data-en="Interactive tools deployed online. If an app is asleep, click “Yes, get this app back up!” — it restarts in seconds.">Des outils interactifs déployés en ligne. Si une app est en veille, cliquez sur « Yes, get this app back up! » — elle redémarre en quelques secondes.</p>
     </div>
     <div class="proj-grid">
+      <div class="proj proj-vedette reveal">
+        <span class="proj-badge" data-fr="Projet récent · mis en avant" data-en="Recent project · featured">Projet récent · mis en avant</span>
+        <div class="proj-ic">🛡️</div>
+        <h3 data-fr="Atelier QDD — Qualité des données Solvabilité 2" data-en="Atelier QDD — Solvency II data quality">Atelier QDD — Qualité des données Solvabilité 2</h3>
+        <p data-fr="Application complète sur un assureur fictif : 20 contrôles automatiques et une note de fiabilité par trimestre, chaque erreur retrouvée jusqu'à la ligne fautive avec son responsable, corrections sur copie recontrôlées et prouvées, lignage des données, chaîne de production SAS comparée valeur par valeur au moteur Python, et un assistant IA en lecture seule qui répond en citant ses sources." data-en="End-to-end application on a fictitious insurer: 20 automated controls and a quarterly reliability score, every error traced to the faulty row with its owner, corrections made on a copy then re-checked and evidenced, data lineage, a SAS production chain compared value by value with the Python engine, and a read-only AI assistant that cites its sources.">Application complète sur un assureur fictif : 20 contrôles automatiques et une note de fiabilité par trimestre, chaque erreur retrouvée jusqu'à la ligne fautive avec son responsable, corrections sur copie recontrôlées et prouvées, lignage des données, chaîne de production SAS comparée valeur par valeur au moteur Python, et un assistant IA en lecture seule qui répond en citant ses sources.</p>
+        <div class="proj-foot"><span class="proj-stack">Python · SQL · SAS · Streamlit · IA</span><a class="proj-link" href="https://appassurancepy-c8qx6jv2si6vydsyodtnwo.streamlit.app/" target="_blank" rel="noopener" data-fr="Ouvrir →" data-en="Open →">Ouvrir →</a></div>
+      </div>
       <div class="proj reveal">
         <div class="proj-ic">🏆</div>
         <h3 data-fr="DataTour — Compétition data science panafricaine" data-en="DataTour — Pan-African data science competition">DataTour — Compétition data science panafricaine</h3>
